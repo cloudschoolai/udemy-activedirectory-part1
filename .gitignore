@@ -1,0 +1,11 @@
+# Never commit secrets
+.env
+*.env
+*vault*.yml
+!*vault*.example.yml
+*.pfx
+*.pem
+*.key
+# Lab artefacts
+*.qcow2
+*.iso
